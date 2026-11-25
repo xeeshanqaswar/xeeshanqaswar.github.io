@@ -1,0 +1,31 @@
+LinkedIn headline (old):
+Senior / Lead Unity Engineer | Multiplayer, Performance & Production Systems | C# • Photon Fusion • Mobile | Technical Leadership
+
+LinkedIn About (old):
+I’m a Senior / Lead Unity Engineer focused on building and stabilizing complex production systems across games and real-time interactive applications.
+
+Over 7+ years of professional Unity development, I’ve worked across commercial games, multiplayer products, mobile applications and research software—often taking ownership of systems where architecture, performance, memory, networking and product requirements intersect.
+
+My strongest areas are:
+
+• Production architecture — designing maintainable Unity systems using clear boundaries, services, interfaces, dependency injection and presentation patterns.
+
+• Performance & memory — diagnosing runtime problems with Unity Profiler, Memory Profiler and Frame Debugger, and improving asset lifecycles, UI rendering, loading, batching and mobile memory usage.
+
+• Multiplayer systems — production experience with Photon Fusion and PUN2, including authority models, tick-based input, networked gameplay/AI, spawning, state synchronization and host migration.
+
+• Mobile production — shipping and debugging Unity applications across iOS and Android, including Addressables, platform-specific debugging and third-party service integrations.
+
+• Technical leadership — translating product and stakeholder requirements into engineering plans, making architectural decisions, reviewing implementation and mentoring developers while remaining hands-on.
+
+Some representative work:
+
+SPACE — Led Unity development of a long-running iPad research platform for spatial cognitive assessment, including architecture, complex experiment-authoring tools, localization, memory optimization and performance work.
+
+G.I. Joe: Wrath of Cobra — Led the multiplayer engineering adaptation of existing gameplay using Photon Fusion, including authority separation, networked combat and AI, spawning, host migration and connection-loss handling.
+
+Pro Golf — Architected a personalization system combining inventory/API integration with Addressables-based progressive content loading and memory-aware asset lifecycle management.
+
+I’m particularly interested in difficult Unity problems involving multiplayer, performance, architecture and production systems—whether in games, simulation, serious games or other real-time interactive products.
+
+Portfolio: zeeshanqaswar.com
