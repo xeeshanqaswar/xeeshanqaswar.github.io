@@ -1,0 +1,24 @@
+# Zeeshan Qaswar — Senior / Lead Unity Engineer & Consultant
+
+> Senior / Lead Unity engineer available for full-time roles and contract or consulting work. Specializes in production architecture, multiplayer (Photon Fusion, PUN2), performance and memory optimization, Addressables and asset lifecycle, live ops, monetization, and technical recovery of existing Unity projects. Also builds Cocos Creator playable ads.
+
+- Contact: xeeshanqaswar@gmail.com
+- LinkedIn: https://www.linkedin.com/in/zeeshanqaswar/
+- GitHub: https://github.com/xeeshanqaswar
+- Resume (PDF): https://zeeshanqaswar.com/Zeeshan_Qaswar_Resume.pdf
+
+## Case studies
+
+- [SPACE — Engineering a Research-Grade Spatial Assessment Platform in Unity](https://zeeshanqaswar.com/case-studies/space/): Engineering case study on leading a multi-year iPad spatial-assessment platform in Unity, covering research tooling, localization, Addressables, memory, UI, and rendering optimization.
+- [G.I. Joe: Wrath of Cobra — Adapting an Existing Action Game for Multiplayer with Photon Fusion](https://zeeshanqaswar.com/case-studies/gi-joe-multiplayer/): Engineering case study on adapting an existing Unity action game for Photon Fusion multiplayer, including authority, networked AI/state, host migration, and offline continuity.
+- [Pro Golf — Progressive Personalisation Loading for a Live Unity Product](https://zeeshanqaswar.com/case-studies/pro-golf-personalisation/): Engineering case study on architecting a Unity personalisation system with progressive animated-content loading, Addressables, API state, memory management, and navigation-aware preloading.
+- [Live POI System — Scaling World-Space Markers to a 250,000-Record Churning Dataset](https://zeeshanqaswar.com/case-studies/poi-system/): Engineering case study on a Unity point-of-interest system that keeps per-frame cost tied to what the camera sees, not to the size of a churning 250,000-record dataset. Spatial hashing, bounded priority selection, pooled Addressables markers, edit-mode tests and profiler measurements.
+
+## Work
+
+- [Jackaroo Master — PlayFab Social Systems and Unity/Cocos Integration](https://zeeshanqaswar.com/work/jackaroo-masters/): Project notes on owning the Unity-side PlayFab and social systems integration for a live multiplayer board/card product, including a Unity↔Cocos WebView bridge.
+- [Duel X — Solo PUN2 Multiplayer Game for WebGL](https://zeeshanqaswar.com/work/duel-x/): Project notes on solo-developing a 2–4 player WebGL math strategy game with Unity and Photon PUN2, including matchmaking, turn synchronization, AI, PlayFab, and Firebase.
+
+## Main page
+
+- [Portfolio home](https://zeeshanqaswar.com/): capabilities, case studies, experience, and contact
