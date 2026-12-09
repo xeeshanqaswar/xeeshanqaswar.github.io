@@ -17,6 +17,7 @@
 ## Work
 
 - [Jackaroo Master — PlayFab Social Systems and Unity/Cocos Integration](https://zeeshanqaswar.com/work/jackaroo-masters/): Project notes on owning the Unity-side PlayFab and social systems integration for a live multiplayer board/card product, including a Unity↔Cocos WebView bridge.
+- [Shellbound: Puzzle Platformer — Cocos Creator, Google Play](https://play.google.com/store/apps/details?id=com.arcaninestudios.shellbound): Independently built and published 2D puzzle platformer made in Cocos Creator. Grow-and-shrink shell mechanic, 64 handcrafted levels across seven chapters, AdMob ads, Google Play in-app purchases, and Firebase analytics.
 - [Duel X — Solo PUN2 Multiplayer Game for WebGL](https://zeeshanqaswar.com/work/duel-x/): Project notes on solo-developing a 2–4 player WebGL math strategy game with Unity and Photon PUN2, including matchmaking, turn synchronization, AI, PlayFab, and Firebase.
 
 ## Main page
