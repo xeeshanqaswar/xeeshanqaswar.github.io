@@ -230,7 +230,7 @@
   <header>
     <p class="app">Selfie Queen: Snap &amp; Style</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">AnviLoop &middot; Effective date: November 6, 2026</p>
+    <p class="meta">AnviLoop &middot; Effective date: December 28, 2026</p>
   </header>
 
   <main>
@@ -264,8 +264,9 @@
           generated from your device.</li>
         <li>The Game shows <strong>ads through Google AdMob</strong>, which uses your device’s <strong>advertising
             ID</strong> and similar information to show and measure ads.</li>
-        <li>Your in-game progress (player name, coins, unlocked items, outfits) is <strong>stored on your
-            device</strong>.</li>
+        <li>Your in-game progress (coins, unlocked items, outfits, leaderboard points) is stored on your device and
+          <strong>saved to your guest account</strong> on our game backend.</li>
+        <li>We use Google Firebase to receive crash reports and, where allowed, to see how the Game is played.</li>
         <li>The Game does <strong>not</strong> access your camera, photos, contacts, microphone or precise location.
         </li>
         <li>We do <strong>not</strong> sell your personal information.</li>
@@ -303,10 +304,25 @@
               and prevent invalid traffic.</td>
           </tr>
           <tr>
-            <td data-label="Type">Game data on your device</td>
-            <td data-label="Examples">Player name you enter, coins, unlocked items, outfits, settings</td>
-            <td data-label="Source &amp; purpose">Stored locally on your device so you can keep playing. We do not
-              upload it to our servers.</td>
+            <td data-label="Type">Gameplay analytics</td>
+            <td data-label="Examples">Screens opened, buttons tapped, rounds played, coins earned and spent, an app
+              instance identifier</td>
+            <td data-label="Source &amp; purpose">Collected by Google Analytics for Firebase to understand how the Game
+              is played and improve it. In the EEA, UK and Switzerland only if you agree.</td>
+          </tr>
+          <tr>
+            <td data-label="Type">Crash &amp; diagnostic data</td>
+            <td data-label="Examples">Error details, the screen where the error happened, device model, operating system
+              version, an installation identifier</td>
+            <td data-label="Source &amp; purpose">Collected by Firebase Crashlytics when the Game crashes or has an
+              error, to find and fix problems. It does not contain your guest account identifier.</td>
+          </tr>
+          <tr>
+            <td data-label="Type">Game progress</td>
+            <td data-label="Examples">Coins, unlocked items, chosen character and outfit, leaderboard points</td>
+            <td data-label="Source &amp; purpose">Stored on your device and in your guest account at Microsoft Azure
+              PlayFab, to keep your progress and run the leaderboard. Other players can see your leaderboard points
+              next to a made-up name based on your guest account.</td>
           </tr>
         </tbody>
       </table>
@@ -321,7 +337,7 @@
         <li>To comply with legal obligations.</li>
       </ul>
       <p>Where the EU/UK General Data Protection Regulation (GDPR) applies, we rely on your <strong>consent</strong> for
-        personalised advertising, and on our <strong>legitimate interests</strong> (running, securing and improving the
+        personalised advertising and gameplay analytics, and on our <strong>legitimate interests</strong> (running, securing and improving the
         Game) or <strong>contract</strong> (providing the Game you chose to play) for the other purposes.</p>
 
       <h2 id="ads">4. Advertising (Google AdMob)</h2>
@@ -345,9 +361,11 @@
       <ul>
         <li><strong>Google AdMob</strong> – advertising. <a href="https://policies.google.com/privacy" target="_blank"
             rel="noopener">Privacy policy</a></li>
-        <li><strong>Microsoft Azure PlayFab</strong> – guest sign-in and game backend, using your device-generated
-          identifier. <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Privacy
+        <li><strong>Microsoft Azure PlayFab</strong> – guest sign-in, saved progress and leaderboard, using your
+          device-generated identifier. <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Privacy
             statement</a></li>
+        <li><strong>Google Firebase</strong> (Analytics and Crashlytics) – gameplay analytics and crash reports. <a
+            href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy information</a></li>
         <li><strong>Unity Technologies</strong> – the game engine used to build the Game. <a
             href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
       </ul>
@@ -358,20 +376,20 @@
       <ul>
         <li><strong>Consent for ads (EEA, UK and Switzerland):</strong> before ads are personalised, the Game shows a
           consent message from Google’s User Messaging Platform. You can accept or decline. If you decline, you may
-          still see non-personalised ads.</li>
+          still see non-personalised ads, and gameplay analytics stays off.</li>
         <li><strong>Advertising ID:</strong> on Android you can reset or delete your advertising ID, or opt out of ads
           personalisation, in <em>Settings &rarr; Google &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>
           on some devices).</li>
         <li><strong>Game data:</strong> uninstalling the Game, or clearing its storage in your device settings, deletes
-          the progress stored on your device.</li>
+          the progress stored on your device. To delete the copy in your guest account, contact us (section 12).</li>
         <li><strong>Stop all collection:</strong> you can stop all collection of information by uninstalling the Game.
         </li>
       </ul>
 
       <h2 id="retention">7. Retention &amp; security</h2>
       <p>We keep information only as long as needed for the purposes above or as required by law. Game progress stays on
-        your device until you delete it. Guest account identifiers held by our backend provider are kept while your
-        account is in use and deleted on request. Our service providers keep data according to their own retention
+        your device until you delete it. Your guest account identifier and the progress saved with it are kept by our
+        backend provider while your account is in use and deleted on request. Our service providers keep data according to their own retention
         policies.</p>
       <p>We use reasonable technical and organisational measures to protect information, but no method of transmission
         or storage is completely secure.</p>
